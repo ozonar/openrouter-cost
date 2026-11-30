@@ -1,7 +1,7 @@
 # Генерация изображений OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-11-23 11:52` (UTC)
+> Последняя генерация: `2026-11-30 13:00` (UTC)
 > Модели, которые генерируют и редактируют изображения. Выход — изображение.
 > Цены: **Цена за токен $/M** — за 1 млн токенов; **Цена за единицу $** —
 > фиксированная цена за единицу вывода (изображение/видео/аудио), если она задана.
@@ -62,7 +62,6 @@
 | `microsoft/mai-image-2.6` | image+text | 38.00 | — | 4k | Генерация и редактирование изображений |
 | `openai/gpt-image-1` | image+text | 40.00 | — | 400k | GPT Image 1; флагман генерации OpenAI |
 | `openai/gpt-5-image` | file+image+text | 40.00 | — | 400k | GPT-5 Image; генерация с точным следованием инструкциям |
-| `microsoft/mai-image-2.5` | image+text | 47.00 | — | 4k | Microsoft MAI Image 2.5; качественная генерация |
 | `recraft/recraft-v4.1-utility-pro` | image+text | 50.30 | — | 65k | Recraft V4.1 Utility Pro; улучшенная практичная |
 | `recraft/recraft-v4.1-pro` | image+text | 50.30 | — | 65k | Recraft V4.1 Pro; расширенные возможности |
 | `recraft/recraft-v4-pro` | image+text | 59.88 | — | 65k | Recraft V4 Pro; расширенные возможности |
@@ -70,7 +69,6 @@
 | `google/gemini-3.1-flash-image-preview` | image+text | 60.00 | — | 65k | Nano Banana 2 Preview; предпросмотр |
 | `recraft/recraft-v4.1-pro-vector` | image+text | 71.86 | — | 65k | Recraft V4.1 Pro Vector; продвинутая векторная |
 | `recraft/recraft-v4-pro-vector` | image+text | 71.86 | — | 65k | Recraft V4 Pro Vector; продвинутая векторная |
-| `microsoft/mai-image-2.5-pro` | image+text | 108.00 | — | 4k | Microsoft MAI Image 2.5 Pro; топовое качество |
 | `google/gemini-3-pro-image` | image+text | 120.00 | $0.0000 | 131k | Nano Banana Pro; топовое качество изображений |
 | `google/gemini-3-pro-image-preview` | image+text | 120.00 | $0.0000 | 65k | Nano Banana Pro Preview; предпросмотр |
 | `bytedance-seed/seedream-5-0-pro` | image+text | 10.78 | $0.0030 | — | Seedream 5 Pro; высокое качество, точное следование промпту |
@@ -79,7 +77,6 @@
 | `bytedance-seed/seedream-5-5` | image+text | 4.79 | $0.0080 | — | Генерация и редактирование изображений |
 | `x-ai/grok-imagine-image-2.0` | image+text | 9.58 | $0.0100 | 65k | Grok Imagine; фотореалистичные изображения |
 | `krea/k3-edit` | image+text | 14.37 | $0.0200 | 65k | Генерация и редактирование изображений |
-| `recraft/recraft-v4.1-flash-v2:free` | text | — | — | 65k | Бесплатная генерация изображений |
 | `openrouter/auto` | audio+file+image+text+video | — | — | 2.0M | Роутер по задачам; выбирает модель автоматически |
 | `openrouter/auto-code` | audio+file+image+text+video | — | — | 2.0M | Генерация и редактирование изображений |
 | `openrouter/auto-beta` | audio+file+image+text+video | — | — | 2.0M | Бета-роутер; выбирает модель автоматически |

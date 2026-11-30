@@ -1,7 +1,7 @@
 # Генерация видео OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-11-23 11:52` (UTC)
+> Последняя генерация: `2026-11-30 13:00` (UTC)
 > Модели, генерирующие видео из текста/изображений.
 > Цены в **USD за 1 млн токенов**. Ранжирование по **цене вывода (output)** по возрастанию.
 
@@ -31,11 +31,8 @@
 | `alibaba/happyhorse-1.1` | image+text | 0.00 | — | HappyHorse 1.1; обновлённая версия |
 | `alibaba/happyhorse-1.0` | image+text | 0.00 | — | HappyHorse 1.0; генерация видео |
 | `x-ai/grok-imagine-video` | image+text | 0.00 | — | Grok Imagine Video; генерация видео xAI |
-| `kwaivgi/kling-v3.0-pro` | image+text | 0.00 | — | Kling 3.0 Pro; качественная генерация |
-| `kwaivgi/kling-v3.0-std` | image+text | 0.00 | — | Kling 3.0 Std; стандартная версия |
 | `google/veo-3.1-fast` | image+text | 0.00 | — | Veo 3.1 Fast; быстрая генерация |
 | `google/veo-3.1-lite` | image+text | 0.00 | — | Veo 3.1 Lite; лёгкая версия |
-| `kwaivgi/kling-video-o1` | image+text | 0.00 | — | Kling Video O1; реалистичная генерация |
 | `minimax/hailuo-2.3` | image+text | 0.00 | — | Hailuo 2.3; проверенная генерация |
 | `bytedance/seedance-2.0` | audio+image+text+video | 0.00 | — | Seedance 2.0; генерация видео ByteDance |
 | `bytedance/seedance-2.0-fast` | audio+image+text+video | 0.00 | — | Seedance 2.0 Fast; быстрая версия |

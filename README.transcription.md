@@ -1,7 +1,7 @@
 # Транскрипция (STT) OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-11-23 11:52` (UTC)
+> Последняя генерация: `2026-11-30 13:00` (UTC)
 > Преобразование аудио в текст. Ранжирование по цене входа.
 > Цены в **USD за 1 млн токенов**. Ранжирование по **цене входа (prompt)** по возрастанию.
 
@@ -10,13 +10,13 @@
 | `openai/gpt-4o-mini-transcribe` | audio | 1.25 | 128k | GPT-4o-mini Transcribe; компактная транскрипция |
 | `google/gemini-3.5-transcribe` | audio | 2.00 | 98k | Компактное распознавание речи |
 | `openai/gpt-4o-transcribe` | audio | 2.50 | 128k | GPT-4o Transcribe; транскрипция GPT-4o |
-| `nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b` | audio | 3.33 | — | Nemotron ASR; многоязычное распознавание |
+| `nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b` | audio | 3.32 | — | Nemotron ASR; многоязычное распознавание |
 | `qwen/qwen3-asr-0.6b` | audio | 3.33 | — | Qwen3 ASR 0.6B; компактный ASR |
 | `openai/whisper-large-v3-turbo` | audio | 3.33 | — | Whisper Large V3 Turbo; быстрая версия |
 | `qwen/qwen3-asr-1.7b` | audio | 7.50 | — | Qwen3 ASR 1.7B; ASR среднего размера |
 | `openai/whisper-large-v3` | audio | 7.50 | — | Whisper Large V3; эталон распознавания речи |
+| `nvidia/nemotron-3.5-transcribe` | audio | 16.66 | — | Транскрипция аудио (аудио → текст) |
 | `moondream/parakeet-ultra` | audio | 16.67 | — | Транскрипция аудио (аудио → текст) |
-| `nvidia/nemotron-3.5-transcribe` | audio | 16.67 | — | Транскрипция аудио (аудио → текст) |
 | `mistralai/voxtral-mini-3b-2507` | audio | 16.67 | — | Voxtral Mini 3B; компактный STT |
 | `nvidia/parakeet-tdt-0.6b-v3` | audio | 16.67 | — | Parakeet TDT 0.6B; компактный ASR |
 | `x-ai/grok-stt-2.0` | audio | 27.78 | — | Транскрипция аудио (аудио → текст) |
