@@ -1,15 +1,18 @@
 # Синтез речи (TTS) OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-11-30 13:00` (UTC)
+> Последняя генерация: `2026-12-07 12:45` (UTC)
 > Преобразование текста в речь. Ранжирование по цене входа (цена токенов текста).
 > Цены в **USD за 1 млн токенов**. Ранжирование по **цене входа (prompt)** по возрастанию.
 
 | Модель | Входная модальность | Цена $/M | Контекст | Описание |
 |---|---|---|---|---|
+| `bytedance-seed/seed-audio-1-5` | audio+image+text+video | 0.00 | — | Синтез речи (текст → аудио) |
+| `fish-audio/s3-pro:free` | text | 0.00 | — | Бесплатный синтез речи |
 | `heygen/heygen-voice-1-turbo:free` | text | 0.00 | — | Бесплатный синтез речи |
 | `bytedance-seed/seed-audio-1-0` | text | 0.00 | — | Синтез речи (текст → аудио) |
 | `fish-audio/s2.1-pro-free:free` | text | 0.00 | — | Fish S2.1 Pro free; бесплатная версия |
+| `qwen/qwen-audio-3.1-tts-flash` | text | 0.23 | — | Быстрый синтез речи |
 | `google/gemini-2.5-flash-tts` | text | 0.50 | 8k | Быстрый синтез речи |
 | `google/gemini-3.8-flash-lite-tts` | text | 0.50 | 32k | Быстрый синтез речи |
 | `google/gemini-3.8-flash-tts` | text | 0.50 | 32k | Быстрый синтез речи |
@@ -20,8 +23,8 @@
 | `canopylabs/orpheus-3b-0.1-ft` | text | 7.00 | 4k | Orpheus 3B; эмоциональный синтез |
 | `sesame/csm-1b` | text | 7.00 | 4k | CSM 1B; разговорный синтез речи |
 | `fish-audio/drama-3` | text | 10.00 | — | Синтез речи (текст → аудио) |
-| `speechify/simba-3.5` | text | 11.25 | — | Синтез речи (текст → аудио) |
 | `mistralai/voxtral-mini-tts-3-0` | text | 13.00 | 4k | Быстрый синтез речи |
+| `speechify/simba-3.5` | text | 15.00 | — | Синтез речи (текст → аудио) |
 | `assemblyai/assemblyai-tts-1` | text | 15.00 | — | Синтез речи (текст → аудио) |
 | `heygen/heygen-voice-1` | text | 15.00 | — | Синтез речи (текст → аудио) |
 | `microsoft/mai-voice-2.1-flash` | text | 15.00 | — | Быстрый синтез речи |
@@ -37,6 +40,7 @@
 | `qwen/qwen-audio-3.0-tts-plus` | text | 20.00 | — | Qwen Audio TTS Plus; качественный синтез |
 | `microsoft/mai-voice-2.1` | text | 22.00 | — | Синтез речи (текст → аудио) |
 | `microsoft/mai-voice-2` | text | 22.00 | — | Microsoft MAI Voice 2; качественный TTS |
+| `qwen/qwen-audio-3.1-tts-plus` | text | 30.00 | — | Качественный синтез речи |
 | `deepgram/aura-2` | text | 30.00 | — | Deepgram Aura 2; естественные голоса |
 | `elevenlabs/eleven-v4-turbo` | text | 40.00 | — | Быстрый синтез речи |
 | `elevenlabs/eleven-v3-conversational` | text | 40.00 | — | Синтез речи (текст → аудио) |

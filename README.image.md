@@ -1,7 +1,7 @@
 # Генерация изображений OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-11-30 13:00` (UTC)
+> Последняя генерация: `2026-12-07 12:45` (UTC)
 > Модели, которые генерируют и редактируют изображения. Выход — изображение.
 > Цены: **Цена за токен $/M** — за 1 млн токенов; **Цена за единицу $** —
 > фиксированная цена за единицу вывода (изображение/видео/аудио), если она задана.
@@ -13,6 +13,7 @@
 | `tencent/hy-image-v3.5-preview` | image+text | 1.60 | — | 100k | Генерация и редактирование изображений |
 | `recraft/recraft-v4.1-flash-v2` | text | 1.68 | — | 65k | Генерация и редактирование изображений |
 | `recraft/recraft-v4.1-flash` | text | 1.68 | — | 65k | Генерация и редактирование изображений |
+| `black-forest-labs/flux-3-1-image` | image+text | 1.80 | — | 46k | Генерация и редактирование изображений |
 | `black-forest-labs/flux-3-image-klein` | image+text | 1.92 | — | 46k | Компактная модель генерации изображений |
 | `meta/muse-image` | image+text | 2.40 | — | 65k | Генерация и редактирование изображений |
 | `black-forest-labs/flux.2-klein-4b` | image+text | 3.42 | — | 40k | FLUX.2 Klein 4B; компактная и быстрая |
@@ -22,11 +23,10 @@
 | `qwen/qwen-image-2.1-turbo` | image+text | 4.41 | — | 65k | Генерация и редактирование изображений |
 | `sourceful/riverflow-v2.5-fast` | image+text | 4.55 | — | 32k | Riverflow V2.5 Fast; быстрая актуальная генерация |
 | `sourceful/riverflow-v2-fast` | image+text | 4.79 | — | 8k | Riverflow V2 Fast; быстрая генерация |
+| `recraft/recraft-v2` | text | 5.27 | — | 65k | Генерация и редактирование изображений |
 | `krea/krea-2-medium` | image+text | 7.19 | — | 65k | Krea 2 Medium; сбалансированная генерация |
 | `black-forest-labs/flux.2-pro` | image+text | 7.32 | — | 46k | FLUX.2 Pro; премиальная генерация Black Forest |
 | `minimax/minimax-h3-image-highspeed` | image+text | 7.60 | — | 4k | Компактная модель генерации изображений |
-| `openai/gpt-image-1-mini` | image+text | 8.00 | — | 400k | GPT Image 1 Mini; быстрая и дешёвая генерация |
-| `openai/gpt-5-image-mini` | file+image+text | 8.00 | — | 400k | GPT-5 Image Mini; лёгкая и быстрая генерация |
 | `recraft/recraft-v4-styles` | image+text | 8.38 | — | 65k | Генерация и редактирование изображений |
 | `bytedance-seed/seedream-5-0-lite` | image+text | 8.38 | — | — | Seedream 5 Lite; быстрая генерация, хорошее качество |
 | `recraft/recraft-v4.1-utility` | image+text | 8.38 | — | 65k | Recraft V4.1 Utility; практичная генерация |
@@ -60,7 +60,6 @@
 | `microsoft/mai-image-2.7` | image+text | 34.00 | — | 4k | Генерация и редактирование изображений |
 | `sourceful/riverflow-v2-pro` | image+text | 35.93 | — | 8k | Riverflow V2 Pro; высокое качество |
 | `microsoft/mai-image-2.6` | image+text | 38.00 | — | 4k | Генерация и редактирование изображений |
-| `openai/gpt-image-1` | image+text | 40.00 | — | 400k | GPT Image 1; флагман генерации OpenAI |
 | `openai/gpt-5-image` | file+image+text | 40.00 | — | 400k | GPT-5 Image; генерация с точным следованием инструкциям |
 | `recraft/recraft-v4.1-utility-pro` | image+text | 50.30 | — | 65k | Recraft V4.1 Utility Pro; улучшенная практичная |
 | `recraft/recraft-v4.1-pro` | image+text | 50.30 | — | 65k | Recraft V4.1 Pro; расширенные возможности |

@@ -1,12 +1,13 @@
 # Транскрипция (STT) OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-11-30 13:00` (UTC)
+> Последняя генерация: `2026-12-07 12:45` (UTC)
 > Преобразование аудио в текст. Ранжирование по цене входа.
 > Цены в **USD за 1 млн токенов**. Ранжирование по **цене входа (prompt)** по возрастанию.
 
 | Модель | Входная модальность | Цена $/M | Контекст | Описание |
 |---|---|---|---|---|
+| `fish-audio/transcribe-2-pro:free` | audio | 0.00 | — | Бесплатная транскрипция |
 | `openai/gpt-4o-mini-transcribe` | audio | 1.25 | 128k | GPT-4o-mini Transcribe; компактная транскрипция |
 | `google/gemini-3.5-transcribe` | audio | 2.00 | 98k | Компактное распознавание речи |
 | `openai/gpt-4o-transcribe` | audio | 2.50 | 128k | GPT-4o Transcribe; транскрипция GPT-4o |
@@ -35,5 +36,7 @@
 | `fish-audio/transcribe-1` | audio | 100.00 | — | Fish Transcribe; транскрипция |
 | `openai/whisper-1` | audio | 100.00 | — | Whisper-1; классическое распознавание |
 | `google/chirp-3` | audio | 266.67 | — | Google Chirp 3; распознавание речи |
+| `microsoft/mai-transcribe-2.5` | audio | 100,000.00 | — | Транскрипция аудио (аудио → текст) |
 | `microsoft/mai-transcribe-2` | audio | 100,000.00 | — | Транскрипция аудио (аудио → текст) |
+| `microsoft/azure-llm-speech` | audio | 360,000.00 | — | Транскрипция аудио (аудио → текст) |
 | `microsoft/mai-transcribe-1.5` | audio | 360,000.00 | — | Microsoft MAI Transcribe; качественная транскрипция |

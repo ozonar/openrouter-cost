@@ -1,12 +1,14 @@
 # Эмбеддинги OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-11-30 13:00` (UTC)
+> Последняя генерация: `2026-12-07 12:45` (UTC)
 > Векторные представления текста. Без ранжирования по стоимости вывода.
 > Цены в **USD за 1 млн токенов**. Без ранжирования по стоимости вывода (иная ценовая модель).
 
 | Модель | Цена $/M | Контекст | Описание |
 |---|---|---|---|
+| `cohere/embed-multilingual-v3.0` | 0.10 | 5.0k | Векторные представления текста |
+| `cohere/embed-english-v3.0` | 0.10 | 5.0k | Векторные представления текста |
 | `perplexity/pplx-embed-v2-context-0.6b` | 0.02 | 32k | Векторные представления текста |
 | `perplexity/pplx-embed-v2-context-9b` | 0.12 | 32k | Векторные представления текста |
 | `cohere/embed-5-fast` | 0.08 | 128k | Векторные представления текста |
@@ -40,6 +42,7 @@
 | `baai/bge-m3` | 0.01 | 8k | BGE M3; многоязычный мультигранулярный |
 | `sentence-transformers/all-mpnet-base-v2` | 0.01 | 5.0k | all-MPNet-base; качественные универсальные |
 | `sentence-transformers/all-minilm-l6-v2` | 0.01 | 5.0k | all-MiniLM-L6; компактные универсальные |
+| `cohere/embed-v4` | 0.12 | 128k | Векторные представления текста |
 | `mistralai/mistral-embed-2312` | 0.10 | 8k | Mistral Embed; надёжный эмбеддер |
 | `google/gemini-embedding-001` | 0.15 | 20k | Gemini Embedding 001; ранний эмбеддер Google |
 | `google/gemini-embedding-001:batch` | 0.07 | 20k | Компактные эмбеддинги |
