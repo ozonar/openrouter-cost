@@ -1,7 +1,7 @@
 # Синтез речи (TTS) OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-12-07 12:45` (UTC)
+> Последняя генерация: `2026-12-14 18:37` (UTC)
 > Преобразование текста в речь. Ранжирование по цене входа (цена токенов текста).
 > Цены в **USD за 1 млн токенов**. Ранжирование по **цене входа (prompt)** по возрастанию.
 
@@ -16,6 +16,7 @@
 | `google/gemini-2.5-flash-tts` | text | 0.50 | 8k | Быстрый синтез речи |
 | `google/gemini-3.8-flash-lite-tts` | text | 0.50 | 32k | Быстрый синтез речи |
 | `google/gemini-3.8-flash-tts` | text | 0.50 | 32k | Быстрый синтез речи |
+| `qwen/qwen-audio-3.1-tts-next` | text | 0.93 | — | Синтез речи (текст → аудио) |
 | `hexgrad/kokoro-82m` | text | 0.99 | 4k | Kokoro 82M; очень дешёвый и быстрый TTS |
 | `google/gemini-2.5-pro-tts` | text | 1.00 | 8k | Быстрый синтез речи |
 | `google/gemini-3.1-flash-tts-preview` | text | 1.00 | 32k | Gemini Flash TTS; синтез речи Google |
@@ -24,6 +25,7 @@
 | `sesame/csm-1b` | text | 7.00 | 4k | CSM 1B; разговорный синтез речи |
 | `fish-audio/drama-3` | text | 10.00 | — | Синтез речи (текст → аудио) |
 | `mistralai/voxtral-mini-tts-3-0` | text | 13.00 | 4k | Быстрый синтез речи |
+| `assemblyai/assemblyai-tts-1-1` | text | 15.00 | — | Синтез речи (текст → аудио) |
 | `speechify/simba-3.5` | text | 15.00 | — | Синтез речи (текст → аудио) |
 | `assemblyai/assemblyai-tts-1` | text | 15.00 | — | Синтез речи (текст → аудио) |
 | `heygen/heygen-voice-1` | text | 15.00 | — | Синтез речи (текст → аудио) |

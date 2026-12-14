@@ -1,7 +1,7 @@
 # Генерация изображений OpenRouter
 
 > Источник: `https://openrouter.ai/api/v1/models?output_modalities=all`
-> Последняя генерация: `2026-12-07 12:45` (UTC)
+> Последняя генерация: `2026-12-14 18:37` (UTC)
 > Модели, которые генерируют и редактируют изображения. Выход — изображение.
 > Цены: **Цена за токен $/M** — за 1 млн токенов; **Цена за единицу $** —
 > фиксированная цена за единицу вывода (изображение/видео/аудио), если она задана.
@@ -40,12 +40,19 @@
 | `recraft/recraft-v4-styles-vector` | image+text | 11.98 | — | 65k | Генерация и редактирование изображений |
 | `krea/krea-2-large` | image+text | 14.37 | — | 65k | Krea 2 Large; мощная генерация изображений |
 | `black-forest-labs/flux.2-flex` | image+text | 14.65 | — | 67k | FLUX.2 Flex; гибкая генерация |
+| `openai/gpt-image-2.6-sunburst:batch` | image+text | 15.00 | — | 400k | Генерация и редактирование изображений |
+| `openai/gpt-image-2.6-flare:batch` | image+text | 15.00 | — | 400k | Генерация и редактирование изображений |
+| `google/gemini-nano-banana-2.1:batch` | image+text | 15.00 | — | 65k | Компактная модель генерации изображений |
+| `openai/gpt-image-2.5-sunburst:batch` | image+text | 15.00 | — | 400k | Генерация и редактирование изображений |
+| `openai/gpt-image-2.5-flare:batch` | image+text | 15.00 | — | 400k | Генерация и редактирование изображений |
+| `google/gemini-3.1-flash-lite-image:batch` | image+text | 15.00 | — | 65k | Компактная модель генерации изображений |
 | `black-forest-labs/flux.2-max` | image+text | 17.09 | — | 46k | FLUX.2 Max; максимальное качество |
 | `microsoft/mai-image-2.6-flash` | image+text | 19.00 | — | 4k | Генерация и редактирование изображений |
 | `recraft/recraft-v4.1-vector` | image+text | 19.16 | — | 65k | Recraft V4.1 Vector; векторная графика |
 | `recraft/recraft-v4-vector` | image+text | 19.16 | — | 65k | Recraft V4 Vector; векторная графика |
 | `recraft/recraft-v4-styles-pro` | image+text | 23.95 | — | 65k | Модель генерации изображений высокого качества |
 | `recraft/recraft-v4-styles-pro-vector` | image+text | 28.74 | — | 65k | Модель генерации изображений высокого качества |
+| `google/gemini-nano-banana-3` | image+text | 30.00 | — | 131k | Компактная модель генерации изображений |
 | `openai/gpt-image-2.6-sunburst` | image+text | 30.00 | — | 400k | Генерация и редактирование изображений |
 | `openai/gpt-image-2.6-flare` | image+text | 30.00 | — | 400k | Генерация и редактирование изображений |
 | `google/gemini-nano-banana-2.1` | image+text | 30.00 | — | 65k | Компактная модель генерации изображений |
@@ -60,7 +67,6 @@
 | `microsoft/mai-image-2.7` | image+text | 34.00 | — | 4k | Генерация и редактирование изображений |
 | `sourceful/riverflow-v2-pro` | image+text | 35.93 | — | 8k | Riverflow V2 Pro; высокое качество |
 | `microsoft/mai-image-2.6` | image+text | 38.00 | — | 4k | Генерация и редактирование изображений |
-| `openai/gpt-5-image` | file+image+text | 40.00 | — | 400k | GPT-5 Image; генерация с точным следованием инструкциям |
 | `recraft/recraft-v4.1-utility-pro` | image+text | 50.30 | — | 65k | Recraft V4.1 Utility Pro; улучшенная практичная |
 | `recraft/recraft-v4.1-pro` | image+text | 50.30 | — | 65k | Recraft V4.1 Pro; расширенные возможности |
 | `recraft/recraft-v4-pro` | image+text | 59.88 | — | 65k | Recraft V4 Pro; расширенные возможности |
@@ -75,6 +81,7 @@
 | `qwen/qwen-image-3-pro` | image+text | 9.58 | $0.0030 | 65k | Qwen Image 3 Pro; повышенное качество и детализация |
 | `bytedance-seed/seedream-5-5` | image+text | 4.79 | $0.0080 | — | Генерация и редактирование изображений |
 | `x-ai/grok-imagine-image-2.0` | image+text | 9.58 | $0.0100 | 65k | Grok Imagine; фотореалистичные изображения |
+| `x-ai/grok-imagine-image-2.0:batch` | image+text | 9.58 | $0.0100 | 65k | Генерация и редактирование изображений |
 | `krea/k3-edit` | image+text | 14.37 | $0.0200 | 65k | Генерация и редактирование изображений |
 | `openrouter/auto` | audio+file+image+text+video | — | — | 2.0M | Роутер по задачам; выбирает модель автоматически |
 | `openrouter/auto-code` | audio+file+image+text+video | — | — | 2.0M | Генерация и редактирование изображений |
